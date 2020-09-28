@@ -1,1 +1,1 @@
-Welcome to the Minecraft Player Head Tools wiki! In this wiki, I will post guides of how to use the addon, as well as in depth examples on how everything works in case you want to make your own Blender addon.
+Welcome to the Minecraft Player Head Tools wiki! In this wiki, I will post guides of how to use the addon, as well as in depth examples on how everything works in case you want to make your own Blender addon. If you want to know about the functionality of certain tools, and can't find a page for them in the wiki, please read the documentation in the README.md.
