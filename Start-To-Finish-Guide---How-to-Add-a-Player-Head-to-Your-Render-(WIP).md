@@ -38,3 +38,13 @@ Below are images from Blender and from Minecraft of the head I will be fixing.
 ![View of the head in Blender](https://i.ibb.co/qMmCMrb/blender-tutorial-5.png)
 
 ![View of the head in Minecraft](https://i.ibb.co/bXDRYS8/blender-tutorial-6.png)
+
+2. Open the addon panel. If the right hand side panel is open, select the `MC Head Tools` tab. If not, press `N` to open the panel.
+
+![The MC Head Tools addon panel](https://i.ibb.co/kMhKBmv/blender-tutorial-7.png)
+
+3. Select the world (your import) and go into edit mode. Select all the visible faces of the pumpkin.
+
+![Select the faces of the pumpkin in edit mode](https://i.ibb.co/HGcRyTy/blender-tutorial-8.png)
+
+4. Find the editing tools section of the addon panel. This section has two buttons: `Prime Cursor` and `Delete Faces`.
