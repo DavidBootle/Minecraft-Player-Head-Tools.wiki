@@ -22,4 +22,5 @@ Before installing the addon, make sure you have Blender 2.8 or higher.
 ![Clicking the checkbox to enable the addon](https://i.ibb.co/xXYnWP3/blender-tutorial-3.png)
 
 5. If the window looks like what's shown below, then the addon is enabled.
+
 ![Checkbox clicked addon enabled](https://i.ibb.co/xsDkJfP/blender-tutorial-4.png)
