@@ -5,6 +5,11 @@ In this start to finish guide, I will show you how to replace the default pumpki
 
 This guide assumes that you have a scene set up and ready to go, aside from player heads. If you need help setting up your scene, look [here](http://www.realtimerendering.com/erich/minecraft/public/mineways/mineways.html) for Mineways documentation and [here](https://theduckcow.com/dev/blender/mcprep/) for the MCPrep addon, which helps with setting up Blender for Minecraft rendering.
 
+## Contents
+
+1. [Installing the Addon](#installing-the-addon)
+2. [Adding a Player Head](#adding-a-player-head)
+
 ## Installing the Addon
 Before installing the addon, make sure you have Blender 2.8 or higher.
 
