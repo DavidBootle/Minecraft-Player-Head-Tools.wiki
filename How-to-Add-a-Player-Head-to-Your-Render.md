@@ -11,6 +11,11 @@ This guide assumes that you have a scene set up and ready to go, aside from play
 2. [Adding a Player Head](#adding-a-player-head)
 3. [Assigning a Skin](#assigning-a-skin)
    1. [Skin from Blockdata](#skin-from-blockdata)
+   2. [Skin from Username](#skin-from-username)
+   3. [Skin from File](#skin-from-file)
+4. [Refinement](#refinement)
+   1. [Rotation](#rotation)
+   2. [Alignment](#alignment)
 
 ## Installing the Addon
 Before installing the addon, make sure you have Blender 2.8 or higher.
@@ -79,9 +84,80 @@ Below are images from Blender and from Minecraft of the head I will be fixing.
 
 [`Skin from Blockdata`](#skin-from-blockdata): Capable of copying the texture from any head that can appear in game. Requires you to have Minecraft open and access to the world you are rendering. The easiest method by far if you have access to your head in-game and don't know the username of the player.
 
-`Skin from Username`: Best option if you know the username of the player head.
+[`Skin from Username`](#skin-from-username): Best option if you know the username of the player head.
 
-`Skin from File`: Slowest option, and requires extra work, but can be used to import any skin file.
+[`Skin from File`](#skin-from-file): Slowest option, and requires extra work, but can be used to import any skin file.
 
 
 ### Skin from Blockdata
+
+1. You will notice that the `Skin from Blockdata` button is grayed out. That's because you don't have block data copied to your clipboard. Open Minecraft and find the head in your world.
+
+![View of the head in Minecraft](https://i.ibb.co/0rvV1gd/blender-tutorial-6.png)
+
+2. Look at the head, and press `F3+I`. You should see the following message appear in chat:
+
+![Blockdata copied message](https://i.ibb.co/6wkMBYH/blender-tutorial-16.png)
+
+3. Go back to Blender (you can close Minecraft now if you want). You will notice that the `Skin from Blockdata` button is no longer grayed out. Click the button, and the skin will be magically applied to the head!
+
+![button is now enabled](https://i.ibb.co/bNdpSC2/blender-tutorial-17.png)
+
+![head has been added to the scene](https://i.ibb.co/YWBJMqy/blender-tutorial-18.png)
+
+Continue to [Refinement](#refinement)
+
+### Skin from Username
+
+1. Click the `Skin from Username` button.
+
+![Location of the skin from username button](https://i.ibb.co/5WwsyPM/blender-tutorial-19.png)
+
+2. Type the username of the head into the text box that appears. Then click `OK`. (Usernames are not case sensitive.)
+
+![Username input box](https://i.ibb.co/nCQr0c7/blender-tutorial-20.png)
+
+3. The skin is magically applied to the head!
+
+![head has been added to the scene](https://i.ibb.co/YWBJMqy/blender-tutorial-18.png)
+
+Continue to [Refinement](#refinement)
+
+### Skin from File
+
+1. Click the `Skin from File` button.
+
+![Location of the skin from file button](https://i.ibb.co/C0kTqDf/blender-tutorial-21.png)
+
+2. Select your Minecraft skin file and click `Skin from File`.
+
+![file viewer](https://i.ibb.co/Jk4qNRt/blender-tutorial-22.png)
+
+3. The skin is magically applied to the head!
+
+![head has been added to the scene](https://i.ibb.co/YWBJMqy/blender-tutorial-18.png)
+
+## Refinement
+Your head may not be placed perfectly. If it is, fantastic! If not, you'll want to use the refinement tools.
+
+### Rotation
+The rotation tools allow you to rotate your head.
+
+The top row of buttons allows you to select the cardinal direction your player head is facing.
+
+![top row of rotation tools](https://i.ibb.co/bQvXTXC/blender-tutorial-23.png)
+
+The bottom row of buttons allows you to adjust the rotation of your head by 30/45 degrees in a certain direction.
+
+![bottom row of rotation tools](https://i.ibb.co/dDxLKtY/blender-tutorial-24.png)
+
+### Alignment
+The alignment tools allow you to place your head properly within the block space as if it was in Minecraft.
+
+The floor alignment tools have 6 alignment modes: `None`, `Center`, `North`, `East`, `South`, and `West`. These modes align the head in the block space horizontally. `Center` places the head directly in the middle of the block space. `North`, `East`, `South`, and `West` place the head on that side of the block space.
+
+![Floor alignment options](https://i.ibb.co/BC3yMTS/blender-tutorial-25.png)
+
+The wall alignment tools consist of 2 buttons: `Set to Floor` and `Set to Wall`. These tools place the heads in the block space vertically. `Set to Floor` aligns the block so that it is 'resting' on the bottom of the block space. `Set to Wall` aligns the block to the center of the block space vertically, as if it was placed on a wall in Minecraft.
+
+![Wall alignment options](https://i.ibb.co/zFg6Np1/blender-tutorial-26.png)
