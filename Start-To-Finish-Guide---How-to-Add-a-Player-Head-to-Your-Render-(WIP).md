@@ -9,6 +9,8 @@ This guide assumes that you have a scene set up and ready to go, aside from play
 
 1. [Installing the Addon](#installing-the-addon)
 2. [Adding a Player Head](#adding-a-player-head)
+3. [Assigning a Skin](#assigning-a-skin)
+   1. [Skin from Blockdata](#skin-from-blockdata)
 
 ## Installing the Addon
 Before installing the addon, make sure you have Blender 2.8 or higher.
@@ -35,16 +37,51 @@ Before installing the addon, make sure you have Blender 2.8 or higher.
 
 Below are images from Blender and from Minecraft of the head I will be fixing.
 
-![View of the head in Blender](https://i.ibb.co/qMmCMrb/blender-tutorial-5.png)
+![View of the head in Blender](https://i.ibb.co/xSzYS7V/blender-tutorial-5.png)
 
-![View of the head in Minecraft](https://i.ibb.co/bXDRYS8/blender-tutorial-6.png)
+![View of the head in Minecraft](https://i.ibb.co/0rvV1gd/blender-tutorial-6.png)
 
 2. Open the addon panel. If the right hand side panel is open, select the `MC Head Tools` tab. If not, press `N` to open the panel.
 
-![The MC Head Tools addon panel](https://i.ibb.co/kMhKBmv/blender-tutorial-7.png)
+![The MC Head Tools addon panel](https://i.ibb.co/hCKs9Yw/blender-tutorial-7.png)
 
 3. Select the world (your import) and go into edit mode. Select all the visible faces of the pumpkin.
 
-![Select the faces of the pumpkin in edit mode](https://i.ibb.co/HGcRyTy/blender-tutorial-8.png)
+![Select the faces of the pumpkin in edit mode](https://i.ibb.co/XFn6PxP/blender-tutorial-8.png)
 
 4. Find the editing tools section of the addon panel. This section has two buttons: `Prime Cursor` and `Delete Faces`.
+
+![The location of the editing tools section of the addon panel](https://i.ibb.co/XFS53hR/blender-tutorial-9.png)
+
+5. Press `Prime Cursor` to move the cursor to the center of the pumpkin.
+
+![Move the cursor to the center of the pumpkin](https://i.ibb.co/s1rcQDv/blender-tutorial-10.png)
+
+6. Remove the pumpkin using the `Delete Faces` button. Make sure to also remove faces of the pumpkin that were previously inaccessible.
+
+![bad all faces not removed](https://i.ibb.co/G7LJNHL/blender-tutorial-11.png)![good all faces removed](https://i.ibb.co/wpCZqZP/blender-tutorial-12.png)
+
+7. Switch to object mode and click the `New Player Head` button in the addon panel. This will add a new player head to your scene.
+
+![The location of the new player head button](https://i.ibb.co/mzF2xwZ/blender-tutorial-13.png)
+
+8. Great job! You now have a player head model in your scene. You'll see a new collection titled `Player Head0` that contains `Inner Skin0` and `Outer Skin0`. Do not rename these objects or the collection. The numbers at the end allow the addon to find the objects. Your screen should now look like what's shown below. Now you can move on to assigning a skin.
+
+![Scene with a player head added to it](https://i.ibb.co/TW9k9Md/blender-tutorial-14.png)
+
+## Assigning a Skin
+
+1. Make sure either `Inner Skin0` or `Outer Skin0` is the actively selected object. (If you have more than 1 player head in your scene, the number at the end may differ.)
+
+![Make sure the player head is selected](https://i.ibb.co/tX2nkNQ/blender-tutorial-15.png)
+
+2. Choose an assignment method. There are 3 ways to assign a skin using this addon. `Skin from Blockdata`, `Skin from Username`, and `Skin from File`. This section will split for each method. You can choose whichever method you like.
+
+[`Skin from Blockdata`](#skin-from-blockdata): Capable of copying the texture from any head that can appear in game. Requires you to have Minecraft open and access to the world you are rendering. The easiest method by far if you have access to your head in-game and don't know the username of the player.
+
+`Skin from Username`: Best option if you know the username of the player head.
+
+`Skin from File`: Slowest option, and requires extra work, but can be used to import any skin file.
+
+
+### Skin from Blockdata
