@@ -24,3 +24,12 @@ Before installing the addon, make sure you have Blender 2.8 or higher.
 5. If the window looks like what's shown below, then the addon is enabled.
 
 ![Checkbox clicked addon enabled](https://i.ibb.co/xsDkJfP/blender-tutorial-4.png)
+
+## Adding a Player Head
+1. Find where the player head is in the model. It will have been replaced with a pumpkin head by Mineways when importing. The best way to find your player head is to use the camera view to move through your scene in first person. To do this, press `Numpad 0` or go to `View -> Cameras -> Active Camera` in the 3D viewport. Then, select the camera object, and press `Shift + ~`. This will allow you to move the camera around the scene using your mouse and WASD as if you are in a video game. When you get the camera position to where you want, left click.
+
+Below are images from Blender and from Minecraft of the head I will be fixing.
+
+![View of the head in Blender](https://i.ibb.co/qMmCMrb/blender-tutorial-5.png)
+
+![View of the head in Minecraft](https://i.ibb.co/bXDRYS8/blender-tutorial-6.png)
